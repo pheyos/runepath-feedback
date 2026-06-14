@@ -1,0 +1,43 @@
+name: "Feedback"
+description: "Eine Idee, einen Vorschlag oder einen allgemeinen Eindruck teilen. / Share an idea, suggestion, or general impression."
+labels: ["feedback"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Dein Feedback hilft dabei, Runepath zu verbessern — danke!
+        Your feedback helps make Runepath better — thank you!
+
+  - type: dropdown
+    id: category
+    attributes:
+      label: "Kategorie / Category"
+      options:
+        - "Spieldesign / Game Design"
+        - "Steuerung / Controls"
+        - "Schwierigkeit / Difficulty"
+        - "Grafik / Visuals"
+        - "Audio"
+        - "Sonstiges / Other"
+    validations:
+      required: true
+
+  - type: textarea
+    id: feedback
+    attributes:
+      label: "Dein Feedback / Your Feedback"
+      description: |
+        Was liegt dir auf dem Herzen? Konkrete Vorschläge sind willkommen. / 
+        What's on your mind? Specific suggestions are welcome.
+    validations:
+      required: true
+
+  - type: textarea
+    id: context
+    attributes:
+      label: "Kontext / Context"
+      description: |
+        Wo im Spiel ist dir das aufgefallen? Welches Level, welche Situation? / 
+        Where in the game did you notice this? Which level, which situation?
+    validations:
+      required: false

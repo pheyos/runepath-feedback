@@ -1,0 +1,81 @@
+name: "Fehlerbericht / Bug Report"
+description: "Etwas funktioniert nicht wie erwartet. / Report something that isn't working as expected."
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Danke, dass du dir die Zeit nimmst, einen Fehler zu melden!
+        Thanks for taking the time to report a bug!
+
+  - type: textarea
+    id: description
+    attributes:
+      label: "Beschreibung / Description"
+      description: |
+        Was ist passiert? Was hast du erwartet? / 
+        What happened? What did you expect?
+      placeholder: |
+        Ich habe … gemacht und dann ist … passiert. Ich hätte … erwartet.
+        I did … and then … happened. I expected …
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: "Schritte zum Reproduzieren / Steps to Reproduce"
+      description: |
+        Wie kann der Fehler reproduziert werden? / 
+        How can the bug be reproduced?
+      placeholder: |
+        1. …
+        2. …
+        3. …
+    validations:
+      required: false
+
+  - type: input
+    id: level
+    attributes:
+      label: "Level (falls zutreffend / if applicable)"
+      placeholder: "z.B. Waldlichtung - Level 4 / e.g. Forest Glade - Level 4"
+    validations:
+      required: false
+
+  - type: dropdown
+    id: platform
+    attributes:
+      label: "Gerät / Device"
+      options:
+        - "Desktop - Windows"
+        - "Desktop - iOS"
+        - "Desktop - Linux"
+        - "Mobile - iOS"
+        - "Mobile - Android"
+        - "Anderes / Other"
+    validations:
+      required: false
+
+  - type: dropdown
+    id: browser
+    attributes:
+      label: "Browser"
+      options:
+        - "Chrome"
+        - "Firefox"
+        - "Safari"
+        - "Edge"
+        - "Anderes / Other"
+    validations:
+      required: false
+
+  - type: textarea
+    id: extra
+    attributes:
+      label: "Weitere Informationen / Additional Information"
+      description: |
+        Screenshots, Videos, Fehlermeldungen — alles, was hilft. / 
+        Screenshots, videos, error messages — anything that helps.
+    validations:
+      required: false
